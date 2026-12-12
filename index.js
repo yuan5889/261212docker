@@ -25,12 +25,12 @@ const VERSION = '3.1.0';
 // ==================================================================
 const CONFIG = {
   // 节点 UUID。自己换一串也行，格式必须是 8-4-4-4-12
-  UUID: '9122a0ff-74f4-476c-a3ae-7b8ec77b12a3',
+  UUID: '74a225a6-dd71-4902-a22e-25272aebbd9c',
 
   // Cloudflare 固定隧道。留空 → 自动使用临时隧道（域名每次重启变化）
   // 填了 token 之后，务必在 CF 后台把 Public Hostname 指向 http://127.0.0.1:3001
-  ARGO_TOKEN: '',
-  ARGO_DOMAIN: '',
+  ARGO_TOKEN: 'aa.yuan.kz.ci',
+  ARGO_DOMAIN: 'eyJhIjoiZmJlZmUzODgwMzcwZGQ3ZDI1MTA5OThlYjFjOThjNzAiLCJ0IjoiODFlMjg3ZTMtMTYxMy00M2I1LTgzMmMtMDYwNWIwOTg2MGMyIiwicyI6Ik5EQTNaVEV5WTJZdE5qZGpZeTAwWlRNNExXSTRZemN0WW1FMllUSmpOakF5WmpWbCJ9',
 
   // 订阅路径与令牌。令牌留空 = 谁拿到地址都能订阅；填一串 = 需要带上才给
   SUB_PATH: '/sub',
