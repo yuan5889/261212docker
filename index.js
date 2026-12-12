@@ -29,8 +29,8 @@ const CONFIG = {
 
   // Cloudflare 固定隧道。留空 → 自动使用临时隧道（域名每次重启变化）
   // 填了 token 之后，务必在 CF 后台把 Public Hostname 指向 http://127.0.0.1:3001
-  ARGO_TOKEN: 'aa.yuan.kz.ci',
-  ARGO_DOMAIN: 'eyJhIjoiZmJlZmUzODgwMzcwZGQ3ZDI1MTA5OThlYjFjOThjNzAiLCJ0IjoiODFlMjg3ZTMtMTYxMy00M2I1LTgzMmMtMDYwNWIwOTg2MGMyIiwicyI6Ik5EQTNaVEV5WTJZdE5qZGpZeTAwWlRNNExXSTRZemN0WW1FMllUSmpOakF5WmpWbCJ9',
+  ARGO_TOKEN: '',
+  ARGO_DOMAIN: '',
 
   // 订阅路径与令牌。令牌留空 = 谁拿到地址都能订阅；填一串 = 需要带上才给
   SUB_PATH: '/sub',
